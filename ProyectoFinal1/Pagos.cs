@@ -31,4 +31,5 @@ namespace ProyectoFinal1
         {
             return _total > montoComparar;
         }
+    }
 }

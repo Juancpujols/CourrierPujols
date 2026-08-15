@@ -1,4 +1,31 @@
-SELECT * FROM cliente
+CREATE DATABASE CourrierPujols;
+GO
+USE CourrierPujols;
+
+CREATE TABLE cliente (
+ClienteId int PRIMARY KEY IDENTITY(1,1),
+nombre varchar (50) not null, 
+Edad int null,
+Cedula varchar(25),
+Direccion varchar(50) not null, 
+Correo varchar (50),
+telefono varchar(20) null, 
+Clave varchar(35)
+);
+
+CREATE TABLE EMPLEADOS (
+EmpleadoId int PRIMARY KEY IDENTITY (1,1),
+Nombre VARCHAR(20) NULL,
+Apellido VARCHAR(20) NULL,
+Direccion VARCHAR(30) NULL,
+Cedula VARCHAR(25) NULL,
+Telefono VARCHAR(20) NULL,
+Tipo VARCHAR(20) NULL,
+Edad INT NULL,
+Correo VARCHAR(30) NOT NULL,
+Clave VARCHAR(20) NOT NULL,
+Sucursal   VARCHAR(50) NULL
+);
 
 CREATE TABLE Sucursal (
 SucursalId int PRIMARY KEY IDENTITY(1,1),
@@ -64,7 +91,7 @@ Fecha datetime,
 Monto float, 
 Estado varchar (30),
 Concepto varchar(50),
-FOREIGN KEY (ClienteId) REFERENCES Cliente(ClienteId)
+FOREIGN KEY (ClienteId) REFERENCES cliente(ClienteId)
 );
 
 CREATE TABLE Mensajero (
