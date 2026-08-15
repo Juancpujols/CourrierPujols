@@ -30,14 +30,14 @@ namespace ProyectoFinal1
         {
             return $"Reclamación #{_reclamacionID} del cliente {_clienteName}, Estado: {_Estado}";
         }
-        public int DiasDesdeReclamo()
+        public int DiasDesdeReclamo() // si pasa de 5 cias pienso ponerle en alta prioridad
         {
             return (DateTime.Now - _fecha).Days;
         }
 
         public string Detalle()
         {
-            return $"Reclamación #{_reclamacionID} sobre paquete {_paqueteID}: {_descripcion}";
+            return $"Reclamación #{_reclamacionID} sobre paquete {_PaqueteID}: {_descripcion}";
         }
 
         public void CambiarEstado(string nuevoEstado)
